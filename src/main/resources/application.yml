@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: ss-magiclink
+  main:
+    allow-bean-definition-overriding: true
+  mail:
+    port: 1025
+    host: localhost
